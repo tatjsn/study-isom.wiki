@@ -4,8 +4,15 @@ emacs + web-mode + flycheck + eslint
 
 ## emacs
 * Install eslint (npm)
+* Install web-mode
+* Setup web-mode
+```
+(add-to-list 'auto-mode-alist '("\\.js[x]?\\'" . web-mode))
+(setq web-mode-content-types-alist
+  '(("jsx" . "\\.js[x]?\\'")))
+```
 * Install flycheck http://www.flycheck.org/manual/latest/Installation.html#Installation
-* Activate flycheck http://www.emacswiki.org/emacs/Flycheck
+* Setup flycheck http://www.emacswiki.org/emacs/Flycheck
 ```lisp
 (add-hook 'after-init-hook #'global-flycheck-mode)
 
